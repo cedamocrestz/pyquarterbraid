@@ -8,15 +8,6 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -31,25 +22,18 @@ void text_contains() {
     (void)found;
 }
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 extern "C" int still_kite();
-extern "C" void swift_signal();
-extern "C" void frost_hollow();
+extern "C" void silver_kite();
+extern "C" void golden_thorn();
+extern "C" void quiet_maple();
+extern "C" void frost_cove();
 
 int main() {
     leading_zeros();
-    is_palindrome();
     text_contains();
-    count_spaces();
-    swift_signal();
-    frost_hollow();
+    silver_kite();
+    golden_thorn();
+    quiet_maple();
+    frost_cove();
     return still_kite();
 }
