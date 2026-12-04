@@ -22,18 +22,38 @@ void text_contains() {
     (void)found;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int still_kite();
-extern "C" void silver_kite();
-extern "C" void golden_thorn();
-extern "C" void quiet_maple();
-extern "C" void frost_cove();
+extern "C" void placid_marble();
+extern "C" void cedar_vale();
+extern "C" void mellow_spruce();
+extern "C" void lucid_quartz();
 
 int main() {
     leading_zeros();
     text_contains();
-    silver_kite();
-    golden_thorn();
-    quiet_maple();
-    frost_cove();
+    is_palindrome();
+    count_spaces();
+    placid_marble();
+    cedar_vale();
+    mellow_spruce();
+    lucid_quartz();
     return still_kite();
 }
